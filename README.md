@@ -1,9 +1,9 @@
 
 # My First Git Project
 
-**Name:** Shreya
+**Name:** SHREYA T Y
 
-**USN / SRN:** Your USN
+**USN / SRN:** R25EA216
 
 **Project Title:** My Personal Introduction Website
 
